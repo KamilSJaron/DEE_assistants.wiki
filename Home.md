@@ -20,7 +20,7 @@ Here is complete list of student meetings, mettings of subcommittee for PhD stud
 
 List of meetings among assistants :
 
-- [15.05. 2017](15.05.2017-assistant-meeting) - teaching loads of assistants, language issues of non-French speakers, need for a departmental statistician
+- [15. 5. 2017](15.05.2017-assistant-meeting) - teaching loads of assistants, language issues of non-French speakers, need for a departmental statistician
 
 List of meetings of subcommittee for PhD students and post-docs : 
 
@@ -28,4 +28,4 @@ List of meetings of subcommittee for PhD students and post-docs :
 
 Relevant notes from the departmental meetings :
 
-- [01.06.2017](01.06.2017-departmental-meeting) - guidelines for content of public PhD defences
+- [1. 6. 2017](01.06.2017-departmental-meeting) - guidelines for content of public PhD defences
