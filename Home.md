@@ -18,14 +18,14 @@ Do not hesitate to contact any of your representatives for any representative re
 
 Here is complete list of student meetings, mettings of subcommittee for PhD students and post-docs and notes from departmental meetings that were relavant to assistants.
 
-Reports of meetings among students will be saved in directory [student_meetings](student_meetings).
+List of meetings among assistants :
 
 - [15.05. 2017](15.05.2017-assistant-meeting) - teaching loads of assistants, language issues of non-French speakers, need for a departmental statistician
 
-Reports of meetings of the subcommittee will be saved in directory [subcommittee_meetings](subcommittee_meetings).
+List of meetings of subcommittee for PhD students and post-docs : 
 
 - 16.11.2016 (report to be added)
 
-Relevant notes from the departmental meetings will be saved in directory [departmental_meetings](departmental_meetings).
+Relevant notes from the departmental meetings :
 
 - [01.06.2017](01.06.2017-departmental-meeting) - guidelines for content of public PhD defences
