@@ -20,7 +20,7 @@ Here is complete list of student meetings, mettings of subcommittee for PhD stud
 
 Reports of meetings among students will be saved in directory [student_meetings](student_meetings).
 
-- [15.05. 2017](15. 05. 2017 assistant meeting) - teaching loads of assistants, language issues of non-French speakers, need for a departmental statistician
+- [15.05. 2017](15._05._2017_assistant_meeting) - teaching loads of assistants, language issues of non-French speakers, need for a departmental statistician
 
 Reports of meetings of the subcommittee will be saved in directory [subcommittee_meetings](subcommittee_meetings).
 
