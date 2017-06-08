@@ -25,6 +25,7 @@ List of meetings among assistants :
 List of meetings of subcommittee for PhD students and post-docs : 
 
 - [16. 11. 2016](16.11.2016-subcommittee-meeting)
+- [8. 6. 2017](08.06.2016-subcommittee-meeting)
 
 Relevant notes from the departmental meetings :
 
