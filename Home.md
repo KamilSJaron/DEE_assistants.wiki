@@ -24,8 +24,8 @@ List of meetings among assistants :
 
 List of meetings of subcommittee for PhD students and post-docs, reports are available at DEE nas server : 
 
-- 16. 11. 2016 : 161116_phd_postdoc_subcommittee_report
-- 8. 6. 2017 : 170608_phd_postdoc_subcommittee_report
+- 16.11. 2016 : 161116_phd_postdoc_subcommittee_report
+- 8.6. 2017 : 170608_phd_postdoc_subcommittee_report
 
 Relevant notes from the departmental meetings :
 
