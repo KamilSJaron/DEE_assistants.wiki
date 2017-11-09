@@ -5,11 +5,10 @@ this wiki will serve as a platform for sharing data and documents of among PhD s
 on departmental meetings :
 - [Chloé](https://www.unil.ch/dee/en/home/menuinst/people/graduate-students/chloe-larose.html) : PhD student representative
 - [Maud](https://www.unil.ch/dee/home/menuinst/people/graduate-students/maud-liegeois.html) : PhD student representative
-- [Jeanne](https://www.unil.ch/dee/home/menuinst/people/post-docs--associates/dr-jeanne-tonnabel.html) : post-doc representative
 - [Jonathan](https://www.unil.ch/dee/en/home/menuinst/people/post-docs--associates/dr-jonathan-romiguier.html) : post-doc representative
 
 on subcommittee meetings :
-- [Kamil](https://www.unil.ch/dee/home/menuinst/people/graduate-students/kamil-jaron.html) : PhD student representative
+- ~[Kamil](https://www.unil.ch/dee/home/menuinst/people/graduate-students/kamil-jaron.html) : PhD student representative~
 - [Paul](http://www.unil.ch/dee/home/menuinst/people/post-docs--associates/dr-paul-saunders.html) : post-doc representative
 
 The detailed infromation about your representatives on different university levels can be find at page [[ Organisation of Representation ]]. Do not hesitate to contact any of your representatives for any representative reason.
