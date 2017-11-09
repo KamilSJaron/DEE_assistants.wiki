@@ -21,6 +21,7 @@ Here is complete list of student meetings, mettings of subcommittee for PhD stud
 List of meetings among assistants :
 
 - [15. 5. 2017](15.05.2017-assistant-meeting) - teaching loads of assistants, language issues of non-French speakers, need for a departmental statistician
+- [9. 11. 2017](09.11.2017-assistant-meeting) - ??
 
 List of meetings of subcommittee for PhD students and post-docs, reports are available at DEE nas server : 
 
